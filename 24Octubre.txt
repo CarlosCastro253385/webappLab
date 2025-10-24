@@ -1,0 +1,20 @@
+Clase 24/Octubre/2025
+
+1. Crear repositorio en GitHub (webappLab) - Visibilidad Pública - Crear Repositorio
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+códigos github:
+echo "# webappLab" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/CarlosCastro253385/webappLab.git
+git push -u origin main
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+3. Abrir Gitbash
+  - pwd
+  - cd c:
+  - ls
+  - mkdir Paso
+  - cd Paso
